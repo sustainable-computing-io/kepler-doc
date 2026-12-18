@@ -123,6 +123,7 @@ hooks:
   - hooks/adopters.py
   - hooks/upstream_links.py
   - hooks/blog_i18n.py
+  - hooks/archive_warning.py
 
 plugins:
   - search:

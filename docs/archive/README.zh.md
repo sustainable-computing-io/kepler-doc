@@ -3,11 +3,6 @@
 !!! warning "机器翻译声明"
     本文档由 AI 语言模型 (Claude) 从英文自动翻译而成。如发现翻译错误或不准确之处，请在 [Kepler 文档项目](https://github.com/sustainable-computing-io/kepler-doc/issues) 中提交 issue 报告问题。
 
-⚠️ **已弃用文档** ⚠️
-
-本目录包含 Kepler 0.9.0 及以下版本的文档。
-这些文档已经**过时**，仅适用于在 Kepler v0.10.0+ 版本中被替换的旧版基于 eBPF 的架构。
-
 ## v0.10.0+ 版本中的变化
 
 Kepler 在 v0.10.0 版本中进行了重大架构重写，引入了：

@@ -1,11 +1,5 @@
 # Archived Documentation - Kepler v0.9.0 and Below
 
-⚠️ **DEPRECATED DOCUMENTATION** ⚠️
-
-This directory contains documentation for Kepler versions 0.9.0 and below.
-This documentation is **outdated** and applies to the legacy eBPF-based
-architecture that was replaced in Kepler v0.10.0+.
-
 ## What Changed in v0.10.0+
 
 Kepler underwent a major architectural rewrite in v0.10.0 that introduced:
