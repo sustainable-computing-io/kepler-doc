@@ -213,3 +213,21 @@ html .md-footer-meta.md-typeset a:hover {
     justify-self: center;
   }
 }
+
+/* Highlight the archived-docs notice with Kepler's site teal. */
+.archive-doc-notice {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 0.25rem solid #009485;
+  border-radius: 0.25rem;
+  background: var(--md-default-bg-color);
+}
+
+.archive-doc-notice p:first-child {
+  margin-top: 0;
+}
+
+.archive-doc-notice p:last-child {
+  margin-bottom: 0;
+}
