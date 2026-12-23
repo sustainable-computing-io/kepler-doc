@@ -122,6 +122,7 @@ extra:
 hooks:
   - hooks/adopters.py
   - hooks/upstream_links.py
+  - hooks/nested_lists.py
   - hooks/blog_i18n.py
 
 plugins:
