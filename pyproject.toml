@@ -75,4 +75,5 @@ dependencies = [
 serve = "mkdocs serve"
 serve-remote = "mkdocs serve -a 0.0.0.0:8000"
 build = "mkdocs build"
+preview = "hack/netlify-preview.sh"
 generate-adopters = "gomplate -d adopters=./data/adopters.yaml -f templates/adopters.md -o docs/project/adopters.md"
