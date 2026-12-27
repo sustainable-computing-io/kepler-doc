@@ -1,4 +1,5 @@
 site_name: Kepler
+site_url: https://sustainable-computing.io/
 repo_url: https://github.com/sustainable-computing-io/kepler
 repo_name: kepler
 theme:
