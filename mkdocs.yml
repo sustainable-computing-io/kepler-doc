@@ -106,7 +106,9 @@ extra_javascript:
 copyright: Copyright &copy; Contributors to the Kepler project
 
 extra:
-  version: v0.4
+  version:
+    provider: mike
+    default: latest
   generator: false
   social:
     - icon: fontawesome/brands/github

@@ -1,7 +1,17 @@
-on:
+name: Deploy docs
+
+on: # yamllint disable-line rule:truthy
   push:
     branches:
       - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -9,6 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0 # mike commits to the gh-pages branch
           submodules: true
       - uses: actions/setup-python@v5
         with:
@@ -19,5 +30,21 @@ jobs:
         with:
           +: gomplate.ca@3.11.4
       - run: gomplate -d adopters=./data/adopters.yaml -f templates/adopters.md -o docs/project/adopters.md
-      - name: Deploy to GitHub Pages
-        run: mkdocs gh-deploy --force
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin gh-pages:gh-pages
+
+      # The submodule pins the latest release. Older versions stay as published.
+      - name: Deploy latest release
+        run: |
+          tag="$(hack/kepler-tag.sh)"
+          mike deploy --push --update-aliases --alias-type=copy "${tag%.*}" latest
+          mike set-default --push latest
+
+      - name: Deploy dev
+        run: |
+          git -C kepler fetch --depth 1 origin main
+          git -C kepler checkout --quiet FETCH_HEAD
+          mike deploy --push dev
