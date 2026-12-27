@@ -1,4 +1,5 @@
 site_name: Kepler
+site_url: https://sustainable-computing.io/
 repo_url: https://github.com/sustainable-computing-io/kepler
 repo_name: kepler
 theme:
@@ -106,7 +107,9 @@ extra_javascript:
 copyright: Copyright &copy; Contributors to the Kepler project
 
 extra:
-  version: v0.4
+  version:
+    provider: mike
+    default: latest
   generator: false
   social:
     - icon: fontawesome/brands/github

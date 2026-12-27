@@ -24,6 +24,7 @@ classifiers = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+	"mike>=2.1",
 	"mkdocs>=1.6",
 	"mkdocs-material>=9.5",
 	"mkdocs-static-i18n>=1.2",
@@ -64,6 +65,7 @@ only-include = [
 
 [tool.hatch.envs.default]
 dependencies = [
+	"mike>=2.1",
 	"mkdocs>=1.6",
 	"mkdocs-material>=9.5",
 	"mkdocs-static-i18n>=1.2",
@@ -73,4 +75,5 @@ dependencies = [
 serve = "mkdocs serve"
 serve-remote = "mkdocs serve -a 0.0.0.0:8000"
 build = "mkdocs build"
+preview = "hack/netlify-preview.sh"
 generate-adopters = "gomplate -d adopters=./data/adopters.yaml -f templates/adopters.md -o docs/project/adopters.md"
